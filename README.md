@@ -1,5 +1,5 @@
 This is a simple c++ bank management system .
-It do the following : 
+It does the following operations : 
 
 [1] Show Client List.
 [2] Add New Client. 
