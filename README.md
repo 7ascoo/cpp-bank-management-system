@@ -14,3 +14,5 @@ It does the following operations :
 [7] Exit. 
 
 you can run it localy using VS code or any IDE that support c++.
+*Note:
+All users data included here are just for testing puropses.
